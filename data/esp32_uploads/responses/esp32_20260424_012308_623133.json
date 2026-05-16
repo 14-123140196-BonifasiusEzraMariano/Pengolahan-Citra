@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "saved_file": "C:\\Users\\ASUS\\Semester 6\\Pengolahan Citra\\project_luka_ai_tahap_awal\\data\\esp32_uploads\\raw\\esp32_20260424_012308_623133.jpg",
+  "label": "ringan",
+  "prediction_source": "rule_based_fallback",
+  "metrics": {
+    "wound_pixels": 53494,
+    "blood_pixels": 0,
+    "blood_ratio": 0.0,
+    "blood_percentage": 0.0
+  }
+}

@@ -1,0 +1,2 @@
+roi_pixels,wound_pixels,blood_pixels,wound_percentage,blood_percentage,blood_ratio,predicted_label,roi_x,roi_y,roi_w,roi_h
+17094,7939,7181,46.443,42.009,0.904522,berat,0,0,154,111

@@ -1,0 +1,13 @@
+{
+  "roi_pixels": 17094,
+  "wound_pixels": 7939,
+  "blood_pixels": 7181,
+  "wound_percentage": 46.443,
+  "blood_percentage": 42.009,
+  "blood_ratio": 0.904522,
+  "predicted_label": "berat",
+  "roi_x": 0,
+  "roi_y": 0,
+  "roi_w": 154,
+  "roi_h": 111
+}
